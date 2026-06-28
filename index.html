@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dallas Plumbing | Local Plumber in Dallas, TX</title>
+  <meta name="description" content="Dallas Plumbing provides local plumbing services in Dallas, TX, including drain cleaning, leak repair, water heater service, toilet repair, pipe repair, and emergency plumbing help.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Dallas Plumbing | Local Plumber in Dallas, TX">
+  <meta property="og:description" content="Fast, dependable plumbing services in Dallas. Call Dallas Plumbing for leaks, drains, water heaters, toilets, pipes, and more.">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --blue: #0b4f8a;
+      --dark: #102032;
+      --light: #f5f8fb;
+      --line: #d9e3ec;
+      --accent: #f4b942;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      background: var(--white);
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .top-bar {
+      background: var(--dark);
+      color: var(--white);
+      font-size: 0.95rem;
+    }
+
+    .top-bar .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 10px 20px;
+    }
+
+    .wrap {
+      width: min(1120px, 100%);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: var(--white);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 18px 20px;
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 1.35rem;
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 0.98rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 12px 18px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: var(--dark);
+      font-weight: 800;
+      text-decoration: none;
+      border: 2px solid var(--accent);
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.75);
+    }
+
+    .hero {
+      background: linear-gradient(120deg, rgba(11, 79, 138, 0.94), rgba(16, 32, 50, 0.96));
+      color: var(--white);
+      padding: 70px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #dbeafe;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      max-width: 760px;
+      font-size: clamp(2.2rem, 5vw, 4.25rem);
+      line-height: 1.05;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 0 26px;
+      font-size: 1.15rem;
+      color: #edf5ff;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .quick-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 8px;
+      padding: 24px;
+    }
+
+    .quick-card h2 {
+      margin-top: 0;
+      font-size: 1.35rem;
+    }
+
+    .quick-card p {
+      margin: 0 0 12px;
+      font-size: 1rem;
+    }
+
+    section {
+      padding: 56px 0;
+    }
+
+    .section-title {
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+
+    .section-title h2 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+      line-height: 1.15;
+    }
+
+    .section-title p {
+      margin: 0;
+      color: #4b5f73;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .service {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      background: var(--white);
+    }
+
+    .service h3 {
+      margin: 0 0 8px;
+      color: var(--blue);
+      font-size: 1.15rem;
+    }
+
+    .service p {
+      margin: 0;
+      color: #4b5f73;
+    }
+
+    .band {
+      background: var(--light);
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .info-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .info-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .info-list strong {
+      color: var(--dark);
+    }
+
+    .contact-box {
+      border-radius: 8px;
+      background: var(--blue);
+      color: var(--white);
+      padding: 28px;
+    }
+
+    .contact-box h2 {
+      margin-top: 0;
+      font-size: 1.8rem;
+    }
+
+    .contact-box p {
+      color: #edf5ff;
+    }
+
+    footer {
+      background: var(--dark);
+      color: var(--white);
+      padding: 26px 0;
+      font-size: 0.95rem;
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 820px) {
+      .top-bar .wrap,
+      nav,
+      .nav-links,
+      .hero-actions,
+      footer .wrap {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .hero-grid,
+      .split,
+      .services {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 48px 0;
+      }
+
+      section {
+        padding: 42px 0;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .info-list li {
+        flex-direction: column;
+        gap: 4px;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Plumber",
+      "name": "Dallas Plumbing",
+      "telephone": "+1-866-939-0025",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3102 Oak Lawn Ave",
+        "addressLocality": "Dallas",
+        "addressRegion": "TX",
+        "postalCode": "75219",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [{
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "06:00",
+        "closes": "17:30"
+      }],
+      "areaServed": "Dallas, TX",
+      "serviceType": [
+        "Drain cleaning",
+        "Leak repair",
+        "Water heater service",
+        "Toilet repair",
+        "Pipe repair",
+        "Fixture installation"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="wrap">
+      <span>Open 6:00 AM - 5:30 PM</span>
+      <a href="tel:8669390025">Call 866-939-0025</a>
+    </div>
+  </div>
+
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="logo" href="#">Dallas Plumbing</a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="button" href="tel:8669390025">Call Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Local Plumbing Company in Dallas, TX</p>
+          <h1>Reliable plumbing help when you need it.</h1>
+          <p>Dallas Plumbing helps homeowners and businesses with leaks, clogged drains, water heaters, toilets, pipes, fixtures, and everyday plumbing repairs across Dallas.</p>
+          <div class="hero-actions">
+            <a class="button" href="tel:8669390025">Call 866-939-0025</a>
+            <a class="button secondary" href="#services">View Services</a>
+          </div>
+        </div>
+        <aside class="quick-card" aria-label="Business information">
+          <h2>Contact Dallas Plumbing</h2>
+          <p><strong>Phone:</strong> <a href="tel:8669390025">866-939-0025</a></p>
+          <p><strong>Hours:</strong> 6:00 AM - 5:30 PM</p>
+          <p><strong>Address:</strong><br>3102 Oak Lawn Ave<br>Dallas, TX 75219</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Plumbing Services</h2>
+          <p>From small fixes to bigger repair jobs, we keep the process simple, responsive, and focused on getting your plumbing working again.</p>
+        </div>
+
+        <div class="services">
+          <article class="service">
+            <h3>Drain Cleaning</h3>
+            <p>Help with slow drains, clogged sinks, backed-up tubs, and blockage issues.</p>
+          </article>
+          <article class="service">
+            <h3>Leak Repair</h3>
+            <p>Repair for leaking pipes, faucets, valves, toilets, and other problem areas.</p>
+          </article>
+          <article class="service">
+            <h3>Water Heaters</h3>
+            <p>Service and repair for hot water issues, water heater leaks, and replacements.</p>
+          </article>
+          <article class="service">
+            <h3>Toilets and Fixtures</h3>
+            <p>Toilet repair, faucet installation, sink repair, garbage disposals, and fixtures.</p>
+          </article>
+          <article class="service">
+            <h3>Pipe Repair</h3>
+            <p>Repair for damaged pipes, low water pressure, and common plumbing line problems.</p>
+          </article>
+          <article class="service">
+            <h3>Emergency Plumbing</h3>
+            <p>Quick help for urgent plumbing problems during regular business hours.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="band">
+      <div class="wrap split">
+        <div>
+          <div class="section-title">
+            <h2>Dallas Plumbers Focused on Fast, Clear Service</h2>
+            <p>We serve customers throughout Dallas with dependable plumbing repairs, straightforward communication, and practical solutions for homes and local businesses.</p>
+          </div>
+          <a class="button" href="tel:8669390025">Schedule Service</a>
+        </div>
+
+        <ul class="info-list" aria-label="Dallas Plumbing details">
+          <li><strong>Business</strong><span>Dallas Plumbing</span></li>
+          <li><strong>Service Area</strong><span>Dallas, TX and nearby areas</span></li>
+          <li><strong>Phone</strong><span><a href="tel:8669390025">866-939-0025</a></span></li>
+          <li><strong>Hours</strong><span>6:00 AM - 5:30 PM</span></li>
+          <li><strong>Address</strong><span>3102 Oak Lawn Ave, Dallas, TX 75219</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-box">
+          <h2>Need a plumber in Dallas?</h2>
+          <p>Call Dallas Plumbing today and tell us what is going on. We will help you figure out the next step and get service scheduled.</p>
+          <a class="button" href="tel:8669390025">Call 866-939-0025</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 Dallas Plumbing. All rights reserved.</span>
+      <span>3102 Oak Lawn Ave, Dallas, TX 75219</span>
+    </div>
+  </footer>
+</body>
+</html>
